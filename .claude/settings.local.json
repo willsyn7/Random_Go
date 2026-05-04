@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"\\\\\\\\wsl.localhost\\\\Ubuntu-22.04\\\\home\\\\mythical_potatoe\\\\projects\\\\GolangCC\")",
+      "Bash(dir \"\\\\\\\\wsl.localhost\\\\Ubuntu-22.04\\\\home\\\\mythical_potatoe\\\\projects\\\\GolangCC\")",
+      "Bash(cat \"\\\\\\\\wsl.localhost\\\\Ubuntu-22.04\\\\home\\\\mythical_potatoe\\\\projects\\\\GolangCC\\\\go.mod\")",
+      "Bash(cat \"\\\\\\\\wsl.localhost\\\\Ubuntu-22.04\\\\home\\\\mythical_potatoe\\\\projects\\\\GolangCC\\\\CC1.go\")"
+    ]
+  }
+}
